@@ -4,35 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "abd1eae56d5f2d20",
+        "id": "f97e9976ba819947",
         "type": "tabs",
         "children": [
           {
-            "id": "5a419182d270c083",
+            "id": "ec6b2671fa647583",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "05_英语/2027_考研英语一_高频短语与固定搭配_冲刺手册.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "2027_考研英语一_高频短语与固定搭配_冲刺手册"
-            }
-          },
-          {
-            "id": "f6e72d5262a63d6f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "05_英语/2027_考研英语一_短语搭配终极应试手册.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "2027_考研英语一_短语搭配终极应试手册"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -92,8 +77,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 205.91015625,
-    "collapsed": true
+    "width": 205.91015625
   },
   "right": {
     "id": "7f4b4e0b83f1f22d",
@@ -109,7 +93,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "05_英语/2027_考研英语一_短语搭配终极应试手册.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -237,11 +220,11 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "f6e72d5262a63d6f",
+  "active": "ec6b2671fa647583",
   "lastOpenFiles": [
     "05_英语/2027_考研英语一_高频短语与固定搭配_冲刺手册.pdf",
-    "04_数学大观/02_线代大观/0线代大观知识点-（导图汇总版）.pdf",
     "05_英语/2027_考研英语一_短语搭配终极应试手册.pdf",
+    "04_数学大观/02_线代大观/0线代大观知识点-（导图汇总版）.pdf",
     "03_计算机系统/02_计算机组成原理/02_王道强化/计组强化P6_总线、IO大题.pdf",
     "03_计算机系统/04_计算机网络/02_王道强化_手稿/计网P4_各层协议封装串讲、路由选择协议（凌乱手稿版）.pdf",
     "03_计算机系统/03_操作系统/04_题本/【A4紧凑】操作系统选择题做题本.pdf",
