@@ -37,8 +37,9 @@
             "state": {
               "type": "webviewer",
               "state": {
+                "url": "https://yanbrick.com/english/read?exam=en1&t=2020-t1&mode=solve",
                 "title": "英砖 · 考研英语长难句精读",
-                "mode": "blank"
+                "mode": "webview"
               },
               "icon": "globe-2",
               "title": "英砖 · 考研英语长难句精读"
@@ -249,6 +250,7 @@
   },
   "active": "3dece63fc37b2216",
   "lastOpenFiles": [
+    "07_DL基础及论文进阶/07_每日论文/2026-12-09-论文推荐.md",
     "05_英语/考研英语一阅读真题_A4装订版.pdf",
     "04_数学大观/01_高数大观/04_微分方程/01_微分方程大观.md",
     "04_数学大观/01_高数大观/05_级数/01_无穷级数大观.md",
