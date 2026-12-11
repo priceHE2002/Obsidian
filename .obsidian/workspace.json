@@ -35,14 +35,12 @@
             "id": "7c5a44f73c13c43d",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "pdf",
               "state": {
-                "url": "https://yanbrick.com/english/read?exam=en1&t=2020-t4&mode=solve",
-                "title": "英砖 · 考研英语长难句精读",
-                "mode": "webview"
+                "file": "04_数学大观/01_高数大观/06_多元积分/01_大观知识点pdf/1.空间解析几何和场论.pdf"
               },
-              "icon": "globe-2",
-              "title": "英砖 · 考研英语长难句精读"
+              "icon": "lucide-file-text",
+              "title": "1.空间解析几何和场论"
             }
           },
           {
@@ -130,8 +128,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 323.38671875,
-    "collapsed": true
+    "width": 323.38671875
   },
   "right": {
     "id": "7f4b4e0b83f1f22d",
@@ -147,6 +144,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "04_数学大观/01_高数大观/06_多元积分/01_大观知识点pdf/1.空间解析几何和场论.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -276,6 +274,7 @@
   },
   "active": "7c5a44f73c13c43d",
   "lastOpenFiles": [
+    "07_DL基础及论文进阶/07_每日论文/2026-12-11-论文推荐.md",
     "07_DL基础及论文进阶/07_每日论文/2026-12-10-论文推荐.md",
     "03_计算机系统/04_计算机网络/05_原书pdf/2027计算机网络_高清带书签版.pdf",
     "03_计算机系统/04_计算机网络/02_王道强化_手稿/计网P3_DNS、HTTP、FTP 应用层协议梳理.pdf",
@@ -311,7 +310,6 @@
     "04_数学大观/02_线代大观/0_笔记/00_线代大观 MOC.md",
     "07_DL基础及论文进阶/07_每日论文/2026-11-28-论文推荐.md",
     "07_DL基础及论文进阶/07_每日论文/2026-11-27-论文推荐.md",
-    "07_DL基础及论文进阶/07_每日论文/2026-11-26-论文推荐.md",
     "10_求职/04_面经与复习/attachments/6a1c537d0000000037035168_2.png",
     "10_求职/04_面经与复习/attachments/6ae9d04f000000001500ae1e_1.png",
     "10_求职/04_面经与复习/attachments/6accbd8a000000000b006067_1.png",
